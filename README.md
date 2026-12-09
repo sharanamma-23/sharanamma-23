@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Sharanamma! 👋
 
-<!--
-**sharanamma-23/sharanamma-23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Test Engineer | QA Engineer
 
-Here are some ideas to get you started:
+I'm a Computer Science Engineering graduate interested in Software Testing and Quality Assurance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👩‍💻 About Me
+- 🎓 Computer Science Engineering Graduate
+- 🔍 Interested in Manual Testing and Automation Testing
+- 🌱 Currently learning Python and Playwright
+- 💻 Practicing SQL, Java and Selenium
+- 🎯 Looking for QA Engineer / Software Test Engineer opportunities
+
+### 🛠️ Technical Skills
+- **Testing:** Manual Testing, Functional Testing, Regression Testing
+- **Automation:** Python, Playwright, Selenium
+- **Programming:** Java, Python
+- **Database:** SQL, MySQL
+- **Tools:** Jira, Git, GitHub
+- **Web:** HTML, CSS, Django
+
+### 📂 Projects
+- Vehicle Service Management System
+- Manual Testing Portfolio
+- Python Playwright Automation
+
+### 📫 Connect With Me
+- LinkedIn: linkedin.com/in/sharanamma12
+- GitHub: https://github.com/sharanamma-23
+

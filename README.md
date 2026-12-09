@@ -25,6 +25,6 @@ I'm a Computer Science Engineering graduate interested in Software Testing and Q
 - Python Playwright Automation
 
 ### 📫 Connect With Me
-- LinkedIn: linkedin.com/in/sharanamma12
+- LinkedIn: https://www.linkedin.com/in/sharanamma12
 - GitHub: https://github.com/sharanamma-23
 
